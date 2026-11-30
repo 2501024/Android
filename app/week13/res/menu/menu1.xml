@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:title="음원 설정">
+        <menu>
+        <group android:checkableBehavior="single">
+            <item
+                android:id="@+id/item1"
+                android:checked="true"
+                android:title="Raw 폴더" />
+            <item
+                android:id="@+id/item2"
+                android:title="Asset 폴더" />
+        </group>
+        </menu>
+    </item>
+
+    <item android:title="Sampling Rate 설정">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/item3"
+                    android:title="느리게 (24000 bps)" />
+                <item
+                    android:id="@+id/item4"
+                    android:checked="true"
+                    android:title="정상 (32000 bps)" />
+                <item
+                    android:id="@+id/item5"
+                    android:title="빠르게 (44100 bps)" />
+            </group>
+        </menu>
+    </item>
+</menu>
